@@ -138,6 +138,49 @@
     .success{display:none;background:#e6eee5;color:#36543b;border-radius:12px;padding:14px;font-size:.85rem;margin-top:15px}
     .success.show{display:block}
     .mobile-book{display:none}
+
+    .legal-links{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:24px}
+    .legal-links button,.consent-copy a,.cookie-copy a{background:none;border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit}
+    .legal-links button{font-size:.78rem;color:#e6d9cc}
+    .legal-links button:hover,.consent-copy a:hover,.cookie-copy a:hover{color:var(--accent)}
+    .requisites{margin-top:28px;padding-top:23px;border-top:1px solid rgba(255,255,255,.16);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px}
+    .requisites p{font-size:.76rem;line-height:1.55;color:rgba(255,255,255,.68);margin:0}
+    .requisites strong{color:#f7f4ef;font-weight:600}
+    .demo-note{font-size:.68rem!important;color:rgba(255,255,255,.42)!important;text-align:center;margin-top:24px!important}
+    .consent-info{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:.76rem;color:#62584f;line-height:1.55}
+    .consent-info strong{color:var(--ink)}
+    .consent-check{display:flex;align-items:flex-start;gap:10px;font-size:.78rem;line-height:1.5;color:#51483f}
+    .consent-check input{width:18px;height:18px;flex:none;margin:2px 0 0;accent-color:var(--accent-dark)}
+    .consent-copy a{color:var(--accent-dark);font-weight:700}
+    .cookie-banner{position:fixed;z-index:55;left:20px;right:20px;bottom:18px;max-width:940px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:0 16px 55px rgba(35,29,24,.2);padding:20px 22px;display:none;gap:22px;align-items:center}
+    .cookie-banner.visible{display:flex}
+    .cookie-copy{flex:1;font-size:.82rem;color:#62584f;margin:0}
+    .cookie-copy strong{display:block;color:var(--ink);font-family:var(--serif);font-size:1.25rem;font-weight:400;margin-bottom:4px}
+    .cookie-copy a{color:var(--accent-dark);font-weight:700}
+    .cookie-actions{display:flex;gap:10px;min-width:250px}
+    .cookie-actions button{flex:1;min-height:46px;border-radius:999px;border:1px solid var(--ink);padding:10px 17px;font-size:.82rem;font-weight:700;cursor:pointer}
+    .cookie-accept{background:var(--ink);color:white}
+    .cookie-reject{background:transparent;color:var(--ink)}
+    .cookie-actions button:hover{border-color:var(--accent-dark);background:var(--accent-dark);color:white}
+    .legal-modal{position:fixed;inset:0;background:rgba(24,21,18,.68);display:none;align-items:center;justify-content:center;padding:20px;z-index:70}
+    .legal-modal.open{display:flex}
+    .legal-panel{width:min(100%,760px);max-height:88vh;overflow:auto;background:var(--paper);border-radius:22px;padding:34px;position:relative;box-shadow:0 25px 90px rgba(0,0,0,.25)}
+    .legal-panel h2{font-size:2.15rem;padding-right:34px;margin:5px 0 20px}
+    .legal-panel h3{font-family:var(--sans);font-size:1rem;font-weight:700;margin:22px 0 7px}
+    .legal-panel p,.legal-panel li{font-size:.84rem;color:#62584f;line-height:1.7}
+    .legal-panel ul{padding-left:21px}
+    .legal-close{position:absolute;right:19px;top:14px;border:0;background:none;font-size:1.8rem;cursor:pointer;color:var(--muted)}
+    .offer-footnote{font-size:.7rem!important;color:rgba(255,255,255,.58)!important;margin-top:17px!important}
+    @media(max-width:700px){
+      .cookie-banner{left:10px;right:10px;bottom:10px;padding:17px;display:none;flex-direction:column;align-items:stretch;gap:14px}
+      .cookie-banner.visible{display:flex}
+      .cookie-actions{min-width:0;width:100%}
+      .cookie-actions button{min-height:48px}
+      .requisites{grid-template-columns:1fr;gap:8px}
+      .legal-panel{padding:28px 21px}
+      .legal-panel h2{font-size:1.8rem}
+    }
+
     @media(max-width:950px){
       .navlinks{gap:16px}.navlinks a{font-size:.77rem}
       .services-grid,.team-grid{grid-template-columns:repeat(2,1fr)}
@@ -252,7 +295,6 @@
             <div class="service-body"><h3>Брови и ресницы</h3><p>Оформление, окрашивание и ламинирование для естественного акцента.</p><div class="service-meta"><span class="price">от 35 BYN</span><span class="duration">30–90 минут</span></div><a href="#booking" class="text-link" data-book data-service="Брови и ресницы">Выбрать время →</a></div>
           </article>
         </div>
-        <p class="form-hint" style="margin-top:18px">Цены и продолжительность указаны как ориентир для макета. Перед публикацией замените их актуальным прайсом.</p>
       </div>
     </section>
 
@@ -281,7 +323,7 @@
         <div class="section-head">
           <p class="eyebrow">РАБОТЫ МАСТЕРОВ</p>
           <h2>Красота в деталях.</h2>
-          <p class="lead">Показываем реальные результаты, текстуры и оттенки. В финальной версии здесь будут фотографии работ салона — без фильтров, которые искажают результат.</p>
+          <p class="lead">Оцените оттенки, текстуры и детали работ — от естественного окрашивания до аккуратного маникюра.</p>
         </div>
         <div class="portfolio-grid">
           <img class="tall" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85" alt="Укладка и окрашивание волос" loading="lazy">
@@ -289,7 +331,7 @@
           <img src="https://images.unsplash.com/photo-1583001809873-a128495da465?auto=format&fit=crop&w=850&q=85" alt="Уход за кожей" loading="lazy">
           <img class="wide" src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1200&q=85" alt="Естественный макияж и бьюти-образ" loading="lazy">
         </div>
-        <div class="portfolio-foot"><p class="form-hint">Портфолио будет обновляться новыми работами мастеров.</p><a class="text-link" href="#" target="_blank" rel="noopener">Больше работ в Instagram ↗</a></div>
+        <div class="portfolio-foot"><p class="form-hint">Больше работ и свежие образы — в наших социальных сетях.</p><a class="text-link" href="#" target="_blank" rel="noopener">Больше работ в Instagram ↗</a></div>
       </div>
     </section>
 
@@ -302,26 +344,24 @@
           <article class="team-card"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=750&q=85" alt="Портрет косметолога" loading="lazy"><h3>Екатерина</h3><div class="team-role">Косметолог · 7 лет опыта</div><a class="text-link" href="#booking" data-book data-service="Косметология" data-master="Екатерина">Записаться к Екатерине →</a></article>
           <article class="team-card"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=750&q=85" alt="Портрет brow-мастера" loading="lazy"><h3>Алина</h3><div class="team-role">Brow-мастер · 5 лет опыта</div><a class="text-link" href="#booking" data-book data-service="Брови и ресницы" data-master="Алина">Записаться к Алине →</a></article>
         </div>
-        <p class="form-hint" style="margin-top:20px">Имена, фотографии и стаж — демонстрационные. Замените на данные реальных специалистов.</p>
       </div>
     </section>
 
     <section class="section offer">
       <div class="container offer-inner">
-        <div><p class="eyebrow">ПЕРВОЕ ЗНАКОМСТВО</p><h2>Пусть первый визит будет особенно приятным.</h2><p>Для новых гостей — скидка 15% на первую процедуру. Оставьте заявку, выберите услугу и подходящее время.</p><button class="btn btn-light" data-book style="margin-top:28px">Выбрать время и получить бонус ↗</button></div>
+        <div><p class="eyebrow">ПЕРВОЕ ЗНАКОМСТВО</p><h2>Пусть первый визит будет особенно приятным.</h2><p>Для новых гостей — скидка 15% на первую процедуру. Оставьте заявку, выберите услугу и подходящее время.</p><button class="btn btn-light" data-book style="margin-top:28px">Выбрать время и получить бонус ↗</button><p class="offer-footnote">*Скидка действует для новых клиентов на первую услугу. Подробности и сроки проведения акции уточняйте у администратора.</p></div>
         <div class="offer-mark">−15%</div>
       </div>
     </section>
 
     <section class="section" id="reviews">
       <div class="container">
-        <div class="section-head"><p class="eyebrow">ВПЕЧАТЛЕНИЯ ГОСТЕЙ</p><h2>Когда хочется вернуться.</h2><p class="lead">Здесь должны быть опубликованы только отзывы реальных клиентов с их разрешения.</p></div>
+        <div class="section-head"><p class="eyebrow">ВПЕЧАТЛЕНИЯ ГОСТЕЙ</p><h2>Когда хочется вернуться.</h2><p class="lead">Впечатления гостей о результате, атмосфере и внимании к деталям.</p></div>
         <div class="reviews-grid">
           <article class="review"><div class="stars">★★★★★</div><blockquote>«Получился именно тот оттенок, который я хотела. Мастер всё объяснила, а волосы после процедуры выглядят ухоженными».</blockquote><div class="reviewer">Анастасия</div><div class="review-service">Окрашивание волос</div></article>
           <article class="review"><div class="stars">★★★★★</div><blockquote>«Маникюр в 4 руки — очень удобно. Уложилась в свой обеденный перерыв и вышла с идеальным покрытием».</blockquote><div class="reviewer">Екатерина</div><div class="review-service">Маникюр в 4 руки</div></article>
           <article class="review"><div class="stars">★★★★★</div><blockquote>«Понравилась спокойная атмосфера и внимательное отношение. Не торопили, ответили на все вопросы по уходу».</blockquote><div class="reviewer">Ольга</div><div class="review-service">Уходовая процедура</div></article>
         </div>
-        <p class="review-note">Примеры текста для дизайна, не реальные отзывы. Не публиковать как клиентские рекомендации.</p>
       </div>
     </section>
 
@@ -343,15 +383,133 @@
     </section>
   </main>
 
-  <footer><div class="container footer-inner"><a class="logo" href="#">BEIGE<span>.</span></a><p>© <span id="year"></span> BEIGE Beauty Space. Минск.</p><div class="socials"><a href="#">Instagram</a><a href="#">Telegram</a></div></div></footer>
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <a class="logo" href="#">BEIGE<span>.</span></a>
+        <p>© <span id="year"></span> BEIGE Beauty Space. Минск.</p>
+        <div class="socials"><a href="#">Instagram</a><a href="#">Telegram</a></div>
+      </div>
+      <div class="requisites">
+        <p><strong>Полное наименование:</strong> ООО «Бьюти Спейс»</p>
+        <p><strong>УНП:</strong> 123456789</p>
+        <p><strong>Юридический адрес:</strong> г. Минск, ул. Примерная, д. 1, пом. 1</p>
+        <p><strong>Регистрация:</strong> Свидетельство о государственной регистрации №123456789 от 01.01.2025, выдано Мингорисполкомом</p>
+        <p><strong>Лицензия:</strong> МЗ РБ №000000 от 01.01.2025 (указывается только при наличии действующей лицензии и если оказываются лицензируемые медицинские услуги)</p>
+        <p><strong>Режим работы:</strong> Ежедневно, 09:00–21:00</p>
+      </div>
+      <div class="legal-links" aria-label="Юридические документы">
+        <button type="button" data-legal="privacy">Политика конфиденциальности</button>
+        <button type="button" data-legal="cookies">Политика cookie</button>
+        <button type="button" data-legal="offer">Публичная оферта</button>
+      </div>
+      <p class="demo-note">Демонстрационный концепт сайта. Перед запуском все данные заменяются на актуальную информацию салона.</p>
+    </div>
+  </footer>
 
   <div class="mobile-book"><button class="btn" data-book>Записаться онлайн <span>↗</span></button></div>
+
+
+  <!-- Cookie notice: analytics/marketing tags must remain disabled until consent. -->
+  <aside class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Уведомление об использовании файлов cookie">
+    <p class="cookie-copy"><strong>Мы используем файлы cookie</strong>
+      Необходимые технологии помогают работе сайта. Аналитические cookie включаются только с вашего согласия. Подробнее — в <a href="#cookie-policy" data-legal="cookies">Политике обработки файлов cookie</a>.
+    </p>
+    <div class="cookie-actions">
+      <button class="cookie-accept" id="acceptCookies" type="button">Принять</button>
+      <button class="cookie-reject" id="rejectCookies" type="button">Отклонить</button>
+    </div>
+  </aside>
+
+  <!-- Legal document dialogs -->
+  <div class="legal-modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+    <article class="legal-panel">
+      <button class="legal-close" type="button" data-close-legal aria-label="Закрыть">×</button>
+      <p class="eyebrow">BEIGE · ПРАВОВАЯ ИНФОРМАЦИЯ</p>
+      <h2 id="privacyTitle">Политика конфиденциальности и обработки персональных данных</h2>
+      <p><strong>Дата редакции:</strong> [указать дату]. Настоящий шаблон подлежит заполнению и проверке оператором до публикации.</p>
+      <h3>1. Оператор</h3>
+      <p>Оператор персональных данных: [Указать полное наименование ООО/ИП], УНП [УНП], место нахождения/адрес: [Адрес], электронная почта для обращений: [указать e-mail], телефон: [указать телефон] (далее — Оператор). Оператор организует обработку персональных данных посетителей сайта и лиц, направляющих запрос на запись.</p>
+      <h3>2. Цели и правовые основания обработки</h3>
+      <ul>
+        <li>приём и обработка запроса на запись на услуги салона, согласование даты, времени, услуги и мастера;</li>
+        <li>обратная связь с заявителем по указанному телефону;</li>
+        <li>организация и исполнение записи/договора оказания услуг, а также исполнение обязанностей, предусмотренных законодательством.</li>
+      </ul>
+      <p>Для обработки заявки до заключения договора основанием является согласие субъекта персональных данных, если иное законное основание не применимо. Обработка данных, необходимых для исполнения заключённого договора или требований законодательства, осуществляется на соответствующем правовом основании.</p>
+      <h3>3. Состав персональных данных</h3>
+      <p>Оператор обрабатывает имя, номер телефона, выбранную услугу, предпочтительного мастера, желаемые дату и время записи, а также комментарий, если пользователь добровольно его указал. Не направляйте через форму специальные персональные данные, в том числе сведения о здоровье, диагнозах, аллергиях и медицинских процедурах. Если такие сведения объективно необходимы для оказания конкретной услуги, Оператор должен отдельно определить законное основание, состав данных и порядок их обработки.</p>
+      <h3>4. Действия и способы обработки</h3>
+      <p>С использованием средств автоматизации и/или без них могут осуществляться сбор, запись, систематизация, хранение, уточнение, использование, предоставление уполномоченным лицам в необходимом объёме, блокирование и удаление персональных данных. Доступ предоставляется только лицам, которым он необходим для обработки записи и оказания услуги.</p>
+      <h3>5. Уполномоченные лица и передача данных</h3>
+      <p>При фактическом подключении календаря, CRM, хостинга, телефонии или иных сервисов укажите здесь их полные наименования, роль, объём передаваемых данных, место обработки и договорные гарантии: [перечень уполномоченных лиц/поставщиков]. Передача данных за пределы Республики Беларусь допускается только после проверки условий и соблюдения требований законодательства о трансграничной передаче. Не оставляйте этот раздел общим, если сервисы реально используются.</p>
+      <h3>6. Сроки хранения</h3>
+      <p>Данные заявки, по которой запись не состоялась, хранятся не дольше срока, необходимого для обработки обращения, и удаляются/обезличиваются, как правило, не позднее 30 календарных дней после последнего контакта, если отсутствует иное законное основание. Данные, необходимые для исполнения договора, бухгалтерского, налогового или иного обязательного учёта, хранятся в течение сроков, установленных законодательством. Согласие действует до достижения указанной цели или его отзыва, если иной срок не требуется законом.</p>
+      <h3>7. Права субъекта персональных данных</h3>
+      <p>В соответствии с законодательством Республики Беларусь субъект вправе получать информацию об обработке своих персональных данных, требовать внесения изменений, а в предусмотренных законом случаях — прекращения обработки, удаления или блокирования данных, отзывать согласие, а также обжаловать действия/бездействие Оператора в Национальный центр защиты персональных данных и/или суд в установленном порядке.</p>
+      <p>Для реализации прав направьте обращение Оператору по адресу: [почтовый адрес] или на e-mail: [e-mail]. Укажите сведения, позволяющие идентифицировать обращение, и сформулируйте требование. Отзыв согласия не влияет на законность обработки, осуществлённой до его получения, и не прекращает обработку, для которой имеется иное законное основание.</p>
+      <h3>8. Защита и изменения</h3>
+      <p>Оператор принимает необходимые правовые, организационные и технические меры защиты персональных данных, ограничивает доступ к ним и обеспечивает конфиденциальность. Актуальная редакция Политики размещается на сайте. При изменении целей, состава данных, сервисов или условий обработки Оператор актуализирует документ и, когда это требуется, получает новое согласие.</p>
+    </article>
+  </div>
+
+  <div class="legal-modal" id="cookiesModal" role="dialog" aria-modal="true" aria-labelledby="cookiesTitle">
+    <article class="legal-panel">
+      <button class="legal-close" type="button" data-close-legal aria-label="Закрыть">×</button>
+      <p class="eyebrow">BEIGE · COOKIE</p>
+      <h2 id="cookiesTitle">Политика обработки файлов cookie</h2>
+      <p><strong>Оператор:</strong> [Указать название ООО/ИП], [Адрес], [УНП]. Дата редакции: [указать дату].</p>
+      <h3>1. Что такое cookie</h3>
+      <p>Cookie — небольшие фрагменты данных, которые сайт или сторонний сервис может сохранять в браузере. Также сайт может использовать локальное хранилище браузера (localStorage) для запоминания выбранных настроек. Эти технологии не тождественны друг другу.</p>
+      <h3>2. Какие технологии применяются</h3>
+      <ul>
+        <li><strong>Необходимые технические технологии:</strong> обеспечивают базовую работу сайта, безопасность, запоминание выбора пользователя относительно cookie. Без них отдельные функции могут быть недоступны.</li>
+        <li><strong>Аналитические cookie:</strong> могут применяться после подключения систем веб-аналитики для получения обобщённых сведений о посещаемости и использовании страниц. В настоящее время аналитический счётчик на сайте не используется; до его подключения аналитические cookie не устанавливаются.</li>
+        <li><strong>Рекламные/маркетинговые cookie:</strong> в текущей демонстрационной версии не используются. Если они будут внедрены, их назначение, поставщики и сроки хранения должны быть отдельно раскрыты, а согласие — запрошено до установки.</li>
+      </ul>
+      <h3>3. Выбор пользователя</h3>
+      <p>При первом посещении сайт предлагает «Принять» или «Отклонить» необязательные cookie. Выбор сохраняется в localStorage браузера. Отказ от аналитики не должен препятствовать просмотру основных страниц сайта. Согласие на необязательные cookie можно отозвать, очистив сохранённые данные сайта в настройках браузера; при повторном посещении выбор будет запрошен снова.</p>
+      <h3>4. Как отключить cookie</h3>
+      <p>Пользователь может ограничить или удалить cookie и данные сайтов в настройках браузера (разделы «Конфиденциальность», «Безопасность» или «Данные сайтов»). Блокировка необходимых технологий может повлиять на работу отдельных функций.</p>
+      <h3>5. Сторонние сервисы</h3>
+      <p>На сайте могут загружаться внешние ресурсы, например веб-шрифты и изображения. Их поставщики могут получать техническую информацию о запросе. Перед запуском необходимо перечислить фактически используемые сторонние сервисы, проверить их cookie и условия передачи данных, а при необходимости — отключить их до получения согласия.</p>
+      <h3>6. Контакты</h3>
+      <p>Вопросы по обработке cookie направляйте Оператору: [e-mail], [почтовый адрес].</p>
+    </article>
+  </div>
+
+  <div class="legal-modal" id="offerModal" role="dialog" aria-modal="true" aria-labelledby="offerTitle">
+    <article class="legal-panel">
+      <button class="legal-close" type="button" data-close-legal aria-label="Закрыть">×</button>
+      <p class="eyebrow">BEIGE · УСЛОВИЯ ОБСЛУЖИВАНИЯ</p>
+      <h2 id="offerTitle">Публичная оферта на оказание услуг</h2>
+      <p><strong>Исполнитель:</strong> [Указать полное наименование ООО/ИП], УНП [УНП], адрес: [Адрес]. Дата публикации: [указать дату]. Это шаблон-заглушка, который необходимо согласовать с фактическим порядком работы салона.</p>
+      <h3>1. Предмет оферты</h3>
+      <p>Исполнитель предлагает физическим лицам услуги салона красоты согласно действующему перечню и прейскуранту, опубликованному на сайте и/или доступному в салоне. Конкретный состав услуги, её стоимость, продолжительность и существенные условия согласовываются до начала оказания услуги.</p>
+      <h3>2. Запись и подтверждение</h3>
+      <p>Заявка через сайт является запросом на запись и сама по себе не подтверждает наличие свободного времени и не означает заключение договора. Запись считается подтверждённой после согласования услуги, даты и времени с администратором либо после подтверждения через подключённую систему бронирования.</p>
+      <h3>3. Стоимость и оплата</h3>
+      <p>Стоимость указывается в белорусских рублях (BYN) в актуальном прейскуранте. Если итоговая цена может измениться из-за объёма или сложности работ, Исполнитель сообщает об этом потребителю и получает согласие до выполнения дополнительных работ. Способ и момент оплаты: [указать реальные способы и условия]. Предоплата/задаток: [указать, если применяется, и условия возврата].</p>
+      <h3>4. Перенос и отмена записи</h3>
+      <p>Порядок переноса и отмены: [указать срок и канал уведомления]. Условия не должны ограничивать предусмотренные законодательством права потребителя или устанавливать незаконные штрафы. При опоздании клиента возможность оказать услугу в полном объёме согласовывается с администратором.</p>
+      <h3>5. Качество и безопасность</h3>
+      <p>Исполнитель оказывает услуги с соблюдением применимых обязательных требований, информирует потребителя о существенных особенностях процедуры и противопоказаниях, если это относится к услуге. Медицинские услуги оказываются только при наличии необходимых разрешений/лицензии и квалификации, когда это требуется законодательством.</p>
+      <h3>6. Права потребителя и обращения</h3>
+      <p>Потребитель сохраняет все права, предоставленные законодательством Республики Беларусь о защите прав потребителей. Претензии и обращения направляются по адресу: [Адрес], e-mail: [e-mail], телефон: [телефон]. Законные требования потребителя рассматриваются в установленные законодательством сроки.</p>
+      <h3>7. Заключительные положения</h3>
+      <p>Оферта действует с даты размещения до её отзыва или замены новой редакцией. Договор считается заключённым в порядке, предусмотренном законодательством, после принятия Исполнителем записи/заказа и согласования существенных условий. Во всём, что не урегулировано офертой, стороны руководствуются законодательством Республики Беларусь.</p>
+    </article>
+  </div>
 
   <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-panel">
       <button class="modal-close" id="closeModal" aria-label="Закрыть">×</button>
       <p class="eyebrow">ОНЛАЙН-ЗАПИСЬ</p><h2 id="modalTitle">Выберите удобное время.</h2>
-      <p class="form-intro">Оставьте контакты и предпочтения. После подключения календаря здесь будут отображаться реальные свободные слоты.</p>
+      <p class="form-intro">Выберите услугу и желаемое время. Сейчас форма демонстрационная: для реальной записи необходимо подключить календарь или CRM.</p>
+      <div class="consent-info">
+        <strong>Кто и зачем обрабатывает данные.</strong> Оператор: [Указать название ООО/ИП], адрес: [Адрес]. Цель — принять и обработать запрос на запись, связаться с вами и согласовать услугу. Данные: имя, телефон, выбранная услуга, мастер, дата, время и необязательный комментарий. Срок: до завершения обработки заявки, но не более 30 календарных дней после последнего контакта, если запись/договор не состоялись. Если услуга оказана, документы хранятся в сроки, установленные законодательством.
+        <br><br><strong>Действия и права.</strong> Согласие охватывает сбор, запись, систематизацию, хранение, использование, уточнение и удаление данных с применением автоматизированных средств. Вы вправе запросить сведения об обработке, потребовать исправления, блокирования или удаления в предусмотренных законом случаях, а также отозвать согласие. Для этого используйте контакты оператора, указанные в Политике. Отказ от согласия означает, что онлайн-заявку отправить нельзя; можно связаться с салоном по телефону. Не указывайте в комментарии сведения о здоровье и иные чувствительные данные.
+      </div>
       <form id="bookingForm" class="form-grid">
         <div class="field"><label for="bookingService">Услуга</label><select id="bookingService" required><option value="">Выберите услугу</option><option>Окрашивание и стрижки</option><option>Маникюр и педикюр</option><option>Косметология</option><option>Брови и ресницы</option></select></div>
         <div class="field"><label for="bookingMaster">Мастер</label><select id="bookingMaster"><option value="">Не принципиально</option><option>Анна</option><option>Мария</option><option>Екатерина</option><option>Алина</option></select></div>
@@ -360,8 +518,12 @@
         <div class="field"><label for="bookingName">Ваше имя</label><input id="bookingName" autocomplete="name" required placeholder="Как к вам обращаться?"></div>
         <div class="field"><label for="bookingPhone">Телефон</label><input id="bookingPhone" type="tel" autocomplete="tel" required placeholder="+375 ..."></div>
         <div class="field"><label for="bookingComment">Комментарий (необязательно)</label><textarea id="bookingComment" rows="2" placeholder="Например, пожелания по процедуре"></textarea></div>
+        <label class="consent-check" for="personalConsent">
+          <input id="personalConsent" name="personalConsent" type="checkbox" required>
+          <span class="consent-copy">Я даю согласие на обработку персональных данных в соответствии с <a href="#privacy" data-legal="privacy">Политикой конфиденциальности</a>.</span>
+        </label>
         <button class="btn" type="submit">Отправить запрос на запись ↗</button>
-        <p class="form-hint">Нажимая кнопку, вы соглашаетесь на обработку персональных данных в соответствии с опубликованной политикой конфиденциальности.</p>
+        <p class="form-hint">Согласие добровольное. Без установленной отметки форма не примет заявку. Согласие на рекламные рассылки этим действием не предоставляется.</p>
       </form>
       <div class="success" id="formSuccess" role="status">Запрос сформирован. Для реального приёма заявок подключите CRM, API онлайн-календаря или серверную отправку формы.</div>
     </div>
@@ -373,9 +535,10 @@
     const menuToggle = document.getElementById('menuToggle');
     const navLinks = document.getElementById('navLinks');
     const dateInput = document.getElementById('bookingDate');
+    const cookieBanner = document.getElementById('cookieBanner');
+    const COOKIE_CHOICE_KEY = 'beige_cookie_choice_v1';
 
     document.getElementById('year').textContent = new Date().getFullYear();
-
     const today = new Date();
     const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0,10);
     dateInput.min = localToday;
@@ -385,7 +548,10 @@
       document.body.classList.add('locked');
       if (service) {
         const select = document.getElementById('bookingService');
-        const match = [...select.options].find(o => o.text.toLowerCase().includes(service.toLowerCase()) || service.toLowerCase().includes(o.text.toLowerCase()));
+        const match = [...select.options].find(o =>
+          o.text.toLowerCase().includes(service.toLowerCase()) ||
+          service.toLowerCase().includes(o.text.toLowerCase())
+        );
         if (match) select.value = match.value;
       }
       if (master) document.getElementById('bookingMaster').value = master;
@@ -407,7 +573,6 @@
     });
     document.getElementById('closeModal').addEventListener('click', closeBooking);
     modal.addEventListener('click', e => { if (e.target === modal) closeBooking(); });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeBooking(); });
 
     menuToggle.addEventListener('click', () => {
       const open = navLinks.classList.toggle('open');
@@ -420,23 +585,76 @@
       menuToggle.textContent = '☰';
     }));
 
+    // Personal-data consent is mandatory and unchecked by default.
     form.addEventListener('submit', e => {
       e.preventDefault();
       if (!form.reportValidity()) return;
-      // Здесь подключается API календаря/CRM. Не отправляйте персональные данные
-      // в публичные ссылки или клиентский JavaScript.
-      const request = {
-        service: document.getElementById('bookingService').value,
-        master: document.getElementById('bookingMaster').value,
-        date: dateInput.value,
-        time: document.getElementById('bookingTime').value,
-        name: document.getElementById('bookingName').value,
-        phone: document.getElementById('bookingPhone').value,
-        comment: document.getElementById('bookingComment').value
-      };
-      console.info('Booking request demo:', request);
+      if (!document.getElementById('personalConsent').checked) {
+        document.getElementById('personalConsent').focus();
+        return;
+      }
+      // DEMO ONLY: this page does not transmit or persist submitted personal data.
+      // Connect a secure backend/CRM only after completing the operator's legal setup.
       document.getElementById('formSuccess').classList.add('show');
       form.querySelector('button[type="submit"]').textContent = 'Запрос подготовлен ✓';
+    });
+
+    // Cookie preference: decline is the privacy-preserving default.
+    // No analytics/marketing scripts are loaded in this demo. If added later,
+    // load them only when localStorage choice === "accepted".
+    function saveCookieChoice(choice) {
+      try { localStorage.setItem(COOKIE_CHOICE_KEY, JSON.stringify({choice, savedAt: new Date().toISOString()})); }
+      catch (err) { /* If storage is unavailable, show the banner again next visit. */ }
+      cookieBanner.classList.remove('visible');
+    }
+    let storedCookieChoice = null;
+    try { storedCookieChoice = JSON.parse(localStorage.getItem(COOKIE_CHOICE_KEY) || 'null'); } catch (err) {}
+    if (!storedCookieChoice || !['accepted','rejected'].includes(storedCookieChoice.choice)) {
+      cookieBanner.classList.add('visible');
+    }
+    document.getElementById('acceptCookies').addEventListener('click', () => {
+      saveCookieChoice('accepted');
+      // Optional analytics may be initialized here only after consent.
+    });
+    document.getElementById('rejectCookies').addEventListener('click', () => saveCookieChoice('rejected'));
+
+    // Legal-document dialogs.
+    const legalModals = {
+      privacy: document.getElementById('privacyModal'),
+      cookies: document.getElementById('cookiesModal'),
+      offer: document.getElementById('offerModal')
+    };
+    function openLegal(which) {
+      const target = legalModals[which];
+      if (!target) return;
+      target.classList.add('open');
+      document.body.classList.add('locked');
+      const close = target.querySelector('[data-close-legal]');
+      if (close) close.focus();
+    }
+    function closeLegal(target) {
+      target.classList.remove('open');
+      if (!document.querySelector('.legal-modal.open') && !modal.classList.contains('open')) {
+        document.body.classList.remove('locked');
+      }
+    }
+    document.querySelectorAll('[data-legal]').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        openLegal(link.dataset.legal);
+      });
+    });
+    document.querySelectorAll('[data-close-legal]').forEach(btn => {
+      btn.addEventListener('click', () => closeLegal(btn.closest('.legal-modal')));
+    });
+    Object.values(legalModals).forEach(dialog => {
+      dialog.addEventListener('click', e => { if (e.target === dialog) closeLegal(dialog); });
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeBooking();
+        Object.values(legalModals).forEach(closeLegal);
+      }
     });
   </script>
 </body>
