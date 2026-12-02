@@ -135,6 +135,8 @@
     .field input,.field select,.field textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:11px;background:var(--white);color:var(--ink);outline:none}
     .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent)}
     .form-hint{font-size:.72rem;color:var(--muted);margin:0}
+    .form-status{font-size:.82rem;color:var(--accent-dark);margin:4px 0 0;min-height:1.3em}
+    .hp-field{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
     .success{display:none;background:#e6eee5;color:#36543b;border-radius:12px;padding:14px;font-size:.85rem;margin-top:15px}
     .success.show{display:block}
     .mobile-book{display:none}
@@ -331,7 +333,7 @@
           <img src="https://images.unsplash.com/photo-1583001809873-a128495da465?auto=format&fit=crop&w=850&q=85" alt="Уход за кожей" loading="lazy">
           <img class="wide" src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1200&q=85" alt="Естественный макияж и бьюти-образ" loading="lazy">
         </div>
-        <div class="portfolio-foot"><p class="form-hint">Больше работ и свежие образы — в наших социальных сетях.</p><a class="text-link" href="#" target="_blank" rel="noopener">Больше работ в Instagram ↗</a></div>
+        <div class="portfolio-foot"><p class="form-hint">Больше работ и свежие образы — в наших социальных сетях.</p><a class="text-link" href="#" target="_blank" rel="noopener noreferrer">Больше работ в Instagram ↗</a></div>
       </div>
     </section>
 
@@ -349,7 +351,7 @@
 
     <section class="section offer">
       <div class="container offer-inner">
-        <div><p class="eyebrow">ПЕРВОЕ ЗНАКОМСТВО</p><h2>Пусть первый визит будет особенно приятным.</h2><p>Для новых гостей — скидка 15% на первую процедуру. Оставьте заявку, выберите услугу и подходящее время.</p><button class="btn btn-light" data-book style="margin-top:28px">Выбрать время и получить бонус ↗</button><p class="offer-footnote">*Скидка действует для новых клиентов на первую услугу. Подробности и сроки проведения акции уточняйте у администратора.</p></div>
+        <div><p class="eyebrow">ПЕРВОЕ ЗНАКОМСТВО</p><h2>Пусть первый визит будет особенно приятным.</h2><p>Для новых гостей — скидка 15% на первую процедуру. Оставьте заявку, выберите услугу и подходящее время.</p><button class="btn btn-light" data-book style="margin-top:28px">Выбрать время и получить бонус ↗</button><p class="offer-footnote">*Скидка действует для новых клиентов на первую услугу в период с [указать дату начала] по [указать дату окончания акции]. Подробности уточняйте у администратора</p></div>
         <div class="offer-mark">−15%</div>
       </div>
     </section>
@@ -374,10 +376,10 @@
             <div class="contact-line"><span class="contact-symbol">◷</span><div><strong>Время работы</strong><span>Ежедневно, 09:00–21:00</span></div></div>
             <div class="contact-line"><span class="contact-symbol">☎</span><div><strong>Телефон</strong><a href="tel:+375000000000">+375 (XX) XXX-XX-XX</a></div></div>
           </div>
-          <div class="socials" style="color:var(--accent-dark)"><a href="#" target="_blank" rel="noopener">Instagram ↗</a><a href="#" target="_blank" rel="noopener">Telegram ↗</a><a href="#" target="_blank" rel="noopener">WhatsApp ↗</a></div>
+          <div class="socials" style="color:var(--accent-dark)"><a href="#" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="#" target="_blank" rel="noopener noreferrer">Telegram ↗</a><a href="#" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div>
         </div>
         <div class="map-placeholder">
-          <div class="map-placeholder-content"><div class="eyebrow">BEIGE · MINSK</div><h3>Найдите свой маршрут</h3><p>Добавьте сюда карту с точным адресом салона и ссылку на построение маршрута.</p><a class="text-link" href="#" target="_blank" rel="noopener">Построить маршрут ↗</a></div>
+          <div class="map-placeholder-content"><div class="eyebrow">BEIGE · MINSK</div><h3>Найдите свой маршрут</h3><p>Добавьте сюда карту с точным адресом салона и ссылку на построение маршрута.</p><a class="text-link" href="#" target="_blank" rel="noopener noreferrer">Построить маршрут ↗</a></div>
         </div>
       </div>
     </section>
@@ -510,20 +512,26 @@
         <strong>Кто и зачем обрабатывает данные.</strong> Оператор: [Указать название ООО/ИП], адрес: [Адрес]. Цель — принять и обработать запрос на запись, связаться с вами и согласовать услугу. Данные: имя, телефон, выбранная услуга, мастер, дата, время и необязательный комментарий. Срок: до завершения обработки заявки, но не более 30 календарных дней после последнего контакта, если запись/договор не состоялись. Если услуга оказана, документы хранятся в сроки, установленные законодательством.
         <br><br><strong>Действия и права.</strong> Согласие охватывает сбор, запись, систематизацию, хранение, использование, уточнение и удаление данных с применением автоматизированных средств. Вы вправе запросить сведения об обработке, потребовать исправления, блокирования или удаления в предусмотренных законом случаях, а также отозвать согласие. Для этого используйте контакты оператора, указанные в Политике. Отказ от согласия означает, что онлайн-заявку отправить нельзя; можно связаться с салоном по телефону. Не указывайте в комментарии сведения о здоровье и иные чувствительные данные.
       </div>
-      <form id="bookingForm" class="form-grid">
+      <!-- МЕСТО ДЛЯ ПОДКЛЮЧЕНИЯ YCLIENTS, DIKIDI, CRM ИЛИ СЕРВЕРНОГО ОБРАБОТЧИКА -->
+      <form id="bookingForm" class="form-grid" novalidate>
+        <div class="hp-field" aria-hidden="true">
+          <label for="bookingWebsite">Не заполняйте это поле</label>
+          <input id="bookingWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
         <div class="field"><label for="bookingService">Услуга</label><select id="bookingService" required><option value="">Выберите услугу</option><option>Окрашивание и стрижки</option><option>Маникюр и педикюр</option><option>Косметология</option><option>Брови и ресницы</option></select></div>
         <div class="field"><label for="bookingMaster">Мастер</label><select id="bookingMaster"><option value="">Не принципиально</option><option>Анна</option><option>Мария</option><option>Екатерина</option><option>Алина</option></select></div>
         <div class="field"><label for="bookingDate">Желаемая дата</label><input id="bookingDate" type="date" required></div>
         <div class="field"><label for="bookingTime">Предпочтительное время</label><select id="bookingTime" required><option value="">Выберите время</option><option>09:00–11:00</option><option>11:00–13:00</option><option>13:00–15:00</option><option>15:00–17:00</option><option>17:00–19:00</option><option>19:00–21:00</option></select></div>
-        <div class="field"><label for="bookingName">Ваше имя</label><input id="bookingName" autocomplete="name" required placeholder="Как к вам обращаться?"></div>
-        <div class="field"><label for="bookingPhone">Телефон</label><input id="bookingPhone" type="tel" autocomplete="tel" required placeholder="+375 ..."></div>
-        <div class="field"><label for="bookingComment">Комментарий (необязательно)</label><textarea id="bookingComment" rows="2" placeholder="Например, пожелания по процедуре"></textarea></div>
+        <div class="field"><label for="bookingName">Ваше имя</label><input id="bookingName" name="name" type="text" autocomplete="name" required maxlength="80" inputmode="text" placeholder="Как к вам обращаться?"></div>
+        <div class="field"><label for="bookingPhone">Телефон</label><input id="bookingPhone" name="phone" type="tel" autocomplete="tel" required maxlength="24" inputmode="tel" placeholder="+375 ..."></div>
+        <div class="field"><label for="bookingComment">Комментарий (необязательно)</label><textarea id="bookingComment" name="comment" rows="2" maxlength="500" placeholder="Например, пожелания по процедуре"></textarea></div>
         <label class="consent-check" for="personalConsent">
           <input id="personalConsent" name="personalConsent" type="checkbox" required>
           <span class="consent-copy">Я даю согласие на обработку персональных данных в соответствии с <a href="#privacy" data-legal="privacy">Политикой конфиденциальности</a>.</span>
         </label>
         <button class="btn" type="submit">Отправить запрос на запись ↗</button>
         <p class="form-hint">Согласие добровольное. Без установленной отметки форма не примет заявку. Согласие на рекламные рассылки этим действием не предоставляется.</p>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
       </form>
       <div class="success" id="formSuccess" role="status">Запрос сформирован. Для реального приёма заявок подключите CRM, API онлайн-календаря или серверную отправку формы.</div>
     </div>
@@ -586,17 +594,83 @@
     }));
 
     // Personal-data consent is mandatory and unchecked by default.
+    // МЕСТО ДЛЯ ПОДКЛЮЧЕНИЯ YCLIENTS, DIKIDI, CRM ИЛИ СЕРВЕРНОГО ОБРАБОТЧИКА
+    const RATE_LIMIT_KEY = 'beige_booking_last_submit_v1';
+    const RATE_LIMIT_MS = 40 * 1000;
+    const submitButton = form.querySelector('button[type="submit"]');
+    const formStatus = document.getElementById('formStatus');
+    const honeypot = document.getElementById('bookingWebsite');
+
+    // Keep user text as plain text only; never interpret it as markup.
+    function cleanName(value) {
+      return value.normalize('NFC').replace(/[^\\p{L}\\p{M}\\s.'’\\-]/gu, '').replace(/\\s+/g, ' ').trim().slice(0, 80);
+    }
+    function cleanPhone(value) {
+      return value.replace(/[^0-9+()\\-\\s]/g, '').replace(/\\s+/g, ' ').trim().slice(0, 24);
+    }
+    function cleanComment(value) {
+      return value.normalize('NFC').replace(/[<>]/g, '').replace(/[\\u0000-\\u001F\\u007F]/g, ' ').replace(/\\s+/g, ' ').trim().slice(0, 500);
+    }
+
+    const nameInput = document.getElementById('bookingName');
+    const phoneInput = document.getElementById('bookingPhone');
+    const commentInput = document.getElementById('bookingComment');
+    nameInput.addEventListener('blur', () => { nameInput.value = cleanName(nameInput.value); });
+    phoneInput.addEventListener('input', () => { phoneInput.value = cleanPhone(phoneInput.value); });
+    commentInput.addEventListener('blur', () => { commentInput.value = cleanComment(commentInput.value); });
+
+    function getLastSubmitAt() {
+      try {
+        const value = Number(localStorage.getItem(RATE_LIMIT_KEY));
+        return Number.isFinite(value) && value > 0 ? value : 0;
+      } catch (err) {
+        return 0;
+      }
+    }
+
     form.addEventListener('submit', e => {
       e.preventDefault();
+
+      // A filled honeypot indicates likely automated submission. Block silently.
+      if (honeypot.value.trim() !== '') return;
+
       if (!form.reportValidity()) return;
       if (!document.getElementById('personalConsent').checked) {
         document.getElementById('personalConsent').focus();
         return;
       }
-      // DEMO ONLY: this page does not transmit or persist submitted personal data.
-      // Connect a secure backend/CRM only after completing the operator's legal setup.
+
+      // Sanitize every free-text field before any future handoff to a backend.
+      nameInput.value = cleanName(nameInput.value);
+      phoneInput.value = cleanPhone(phoneInput.value);
+      commentInput.value = cleanComment(commentInput.value);
+
+      if (!nameInput.value || !phoneInput.value) {
+        formStatus.textContent = 'Проверьте имя и номер телефона.';
+        return;
+      }
+
+      const now = Date.now();
+      const elapsed = now - getLastSubmitAt();
+      if (elapsed < RATE_LIMIT_MS) {
+        const secondsLeft = Math.ceil((RATE_LIMIT_MS - elapsed) / 1000);
+        formStatus.textContent = `Повторная отправка будет доступна через ${secondsLeft} сек.`;
+        return;
+      }
+
+      // DEMO ONLY: no personal data is transmitted or stored by this static page.
+      // Browser rate limiting and honeypots are deterrents, not server-side security.
+      try { localStorage.setItem(RATE_LIMIT_KEY, String(now)); } catch (err) {}
+      formStatus.textContent = '';
       document.getElementById('formSuccess').classList.add('show');
-      form.querySelector('button[type="submit"]').textContent = 'Запрос подготовлен ✓';
+      document.getElementById('formSuccess').textContent =
+        'Запрос подготовлен. Для реального приёма заявок подключите защищённый серверный обработчик или CRM.';
+      submitButton.textContent = 'Запрос подготовлен ✓';
+      submitButton.disabled = true;
+      window.setTimeout(() => {
+        submitButton.disabled = false;
+        submitButton.textContent = 'Отправить запрос на запись ↗';
+      }, RATE_LIMIT_MS);
     });
 
     // Cookie preference: decline is the privacy-preserving default.
